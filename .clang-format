@@ -1,0 +1,10 @@
+# ClangFormat configuration based on Microsoft style
+---
+Language: Cpp
+BasedOnStyle: Microsoft
+
+# Basic formatting
+TabWidth: 4
+IndentWidth: 4
+UseTab: Never
+ColumnLimit: 120
